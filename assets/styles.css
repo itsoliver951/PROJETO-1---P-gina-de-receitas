@@ -1,0 +1,44 @@
+:root {
+     font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-image: url(bg.jpg);
+    background-size: cover;
+}
+
+#page {
+    box-sizing: border-box;
+    max-width: 800px;
+    padding: 24px;
+    background-color: #f0e8c2;
+    border-radius: 24px;
+    margin: 48px auto;
+    box-shadow: 1px 10px 20px 10px rgba(0, 0, 0, 0.308);
+}
+
+img {
+    border-radius: 16px;
+}
+
+
+h1 {
+    line-height: 140px;
+    font-size: 42px;
+    font-weight: 800;
+    
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+footer {
+    color: #f0e8c2;
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+}
